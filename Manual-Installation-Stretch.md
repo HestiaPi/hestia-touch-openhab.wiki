@@ -60,8 +60,9 @@ Make WiFi reconnect on drop
 
 
 
-`sudo rm -rf LCD-show*;
-sudo mkdir /etc/X11/xorg.conf.d `
+`sudo rm -rf LCD-show*;`
+
+`sudo mkdir /etc/X11/xorg.conf.d `
 
 `sudo touch /etc/X11/xorg.conf.d/99-calibration.conf `
 
@@ -69,11 +70,15 @@ sudo mkdir /etc/X11/xorg.conf.d `
 
 
 
-`Section "InputClass"
-Identifier "calibration"
-MatchProduct "ADS7846 Touchscreen"
-Option "Calibration" "3900 218 246 3832"
-EndSection`
+`Section "InputClass"`
+
+`Identifier "calibration"`
+
+`MatchProduct "ADS7846 Touchscreen"`
+
+`Option "Calibration" "3900 218 246 3832"`
+
+`EndSection`
 
 
 To get more precise touch, adjust the 4 numbers according to YOUR calibration output from the below steps
@@ -373,18 +378,15 @@ Set DejaVu Sans for Standard
 
 ##### SD OPTIMISATION #####
 
-`sudo dphys-swapfile swapoff'
-
-'sudo nano /etc/fstab`
+`sudo dphys-swapfile swapoff
+sudo nano /etc/fstab`
 
 add at the end:
 
 
-`tmpfs /var/tmp tmpfs nodev,nosuid,size=50M 0 0`
-
-`tmpfs /tmp tmpfs defaults,noatime,nosuid,size=100m 0 0`
-
-`#tmpfs /var/log tmpfs nodev,nosuid,size=50M 0 0`
+`tmpfs /var/tmp tmpfs nodev,nosuid,size=50M 0 0
+tmpfs /tmp tmpfs defaults,noatime,nosuid,size=100m 0 0
+#tmpfs /var/log tmpfs nodev,nosuid,size=50M 0 0`
 
 For maximum optimisation you can disable logging by uncommenting the last line
 ##### SD OPTIMISATION #####
