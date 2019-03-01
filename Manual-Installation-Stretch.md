@@ -6,8 +6,6 @@ Good. Once this is clear lets dig into it right away:
 
 If you are looking for the old installation steps for&nbsp;Raspbian Jessie click [here](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Manual-Installation-Jessie).
 
-Note: Groups of commands may be shown with a \ at the end of each line and a && at the beginning. This makes it easier to copy-paste them over SSH and run them all one after the other unless any command fails.
-
 ***
 
 ##### SYSTEM #####
