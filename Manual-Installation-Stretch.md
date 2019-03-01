@@ -1,5 +1,6 @@
 <h1>Here be dragons!</h1>
-<p><a href="https://hestiapi.com/documentation/user-manual/manual-installation/danger-34250_640/"><img src="https://hestiapi.com/wp-content/uploads/danger-34250_640-300x289.png"></a></p>
+<a href="https://hestiapi.com/documentation/user-manual/manual-installation/danger-34250_640/"><img src="https://hestiapi.com/wp-content/uploads/danger-34250_640-300x289.png"></a>
+
 We cannot stress enough that following the below steps is a long and delicate process. We try our best to not have to run any other command but please don't simply copy-paste them in your terminal without paying attention. It may be outdated, missing or overlapping information. So only advanced users should try it. OK?
 
 Good. Once this is clear lets dig into it right away:
