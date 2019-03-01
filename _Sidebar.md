@@ -11,6 +11,6 @@
 <details> 
 <summary>Hardware</summary>
 
-* PCB Soldering
+* [PCB Soldering](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-Soldering-Guide)
 * Wall installation
 </details>
