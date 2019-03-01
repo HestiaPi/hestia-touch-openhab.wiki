@@ -1,0 +1,1 @@
+If you prefer alternative software options, our community has put together [this](https://hestiapi.com/alternative-software/).
