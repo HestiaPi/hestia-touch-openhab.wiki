@@ -1,4 +1,3 @@
-<h2>Connect to your WiFi</h2>
 As of 10.1 version (July 2018), you can now connect your phone to the "HESTIAPI" network with HESTIAPI as the password. Once connected you will automatically be prompted on your phone to select your WiFi network (no hidden SSID supported yet) and enter the password. Your HestiaPi will restart to connect to your network and the HESTIAPI network will not be shown again if the details were correct.
 
 For older versions see below:
