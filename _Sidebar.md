@@ -1,4 +1,4 @@
-<details> 
+<details open> 
 <summary>Heading</summary>
 
 + markdown [asda](asdasd) 1
