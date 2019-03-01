@@ -1,8 +1,10 @@
 <details open> 
-<summary>Heading</summary>
+<summary>Installation &amp; Configuration</summary>
 
-+ markdown [asda](asdasd) 1
-  + nested [list](asdasd) 1
-  + nested list 2
-+ markdown [list](asdasda) 2 
++ Installation
+  + Quick installation
+  + Manual installation
+  + Alternative Software
+
++ Configuration
 </details>
