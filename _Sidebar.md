@@ -1,4 +1,11 @@
-<details> <summary>Heading</summary> + markdown list 1 + nested list 1 + nested list 2 + markdown list 2 </details>
+<details> 
+<summary>Heading</summary>
+
++ markdown [asda](asdasd) 1
++ nested [list](asdasd) 1
++ nested list 2
++ markdown [list](asdasda) 2 
+</details>
 
 Home
 ├── Level 1
