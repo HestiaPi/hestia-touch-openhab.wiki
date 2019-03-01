@@ -1,10 +1,10 @@
-> Home
-> ├── Level 1
-> │   ├── Page 1.0
-> │   ├── Page 1.1
-> └── Level 2
->     ├── Page 2.0
->     ├── Page 2.1
->     └── Level 2.1
->         ├── Page 2.1.0
->         ├── Page 2.1.1
+`Home`
+`├── Level 1`
+`│   ├── Page 1.0`
+`│   ├── Page 1.1`
+`└── Level 2`
+    `├── Page 2.0`
+    `├── Page 2.1`
+    `└── Level 2.1`
+        `├── Page 2.1.0`
+        `├── Page 2.1.1`
