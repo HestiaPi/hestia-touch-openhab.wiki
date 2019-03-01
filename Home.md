@@ -1,1 +1,1 @@
-Welcome to the hestia-touch-openhab wiki!
+We are proudly merging all documentation in one place where people can edit instructions or add missing info.
