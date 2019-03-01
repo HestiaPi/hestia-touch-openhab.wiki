@@ -12,6 +12,7 @@
 
 * [PCB Soldering](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-Soldering-Guide)
 * [Wall installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Wall-installation)
+* Printing the case
 </details>
 
 <details> 
