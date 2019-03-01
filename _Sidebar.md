@@ -1,10 +1,19 @@
-<details open> 
-<summary>Installation &amp; Configuration</summary>
+<details>
+<summary>Software</summary>
 
-+ Installation
-  + Quick installation
-  + Manual installation
-  + Alternative Software
+* Installation
+  * Quick installation
+  * Manual installation
+  * Alternative Software
 
-+ Configuration
+* Configuration
+
+</details>
+
+<details> 
+<summary>Hardware</summary>
+
+* PCB Soldering
+* Wall installation
+
 </details>
