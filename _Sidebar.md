@@ -17,6 +17,7 @@
 <details> 
 <summary>Configuration</summary>
 
+* First boot
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
 </details>
