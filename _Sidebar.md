@@ -4,7 +4,7 @@
 
 * Installation
   * [Quick installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Quick-installation)
-  * Manual installation
+  * [Manual installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Manual-Installation-Stretch)
   * Alternative Software
 * Configuration
 </details>
