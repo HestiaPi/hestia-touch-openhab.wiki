@@ -13,6 +13,7 @@
 * [PCB Soldering](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-Soldering-Guide)
 * [Wall installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Wall-installation)
 * Printing the case
+* [Older models](https://hestiapi.com/guides/hestiapi-guide/)
 </details>
 
 <details> 
@@ -21,4 +22,8 @@
 * [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot)
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
+  * Update you DynDNS automatically
+  * Easy remote access
+  * Add atmospheric Pressure
+* [File Structure & Paths](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
 </details>
