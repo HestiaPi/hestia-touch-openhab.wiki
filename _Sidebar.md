@@ -27,3 +27,10 @@
   * Add atmospheric Pressure
 * [File Structure & Paths](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
 </details>
+
+<details> 
+<summary>FAQ</summary>
+
+* Configuration
+* Troubleshooting
+</details>
