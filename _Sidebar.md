@@ -23,7 +23,7 @@
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
   * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
-  * Update you DynDNS automatically
+  * [Update you DynDNS automatically](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
   * Add atmospheric Pressure
 * [File Structure & Paths](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
 </details>
