@@ -27,7 +27,7 @@ or to go back to Celsius:
 Enter hestia at the password prompt. Within seconds the temperature displayed on the left of the LCD will change to F values and after a few seconds (once the rules file gets processed) the setpoint value on the right will update too.
 
 ### MQTT configuration
-
+All the topics are defined in either the .items or the .things [file](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths).
 Confirm by subscribing from another laptop to all (#) MQTT IDs and listen for published messages while you play with your HestiaPi. For Linux users, run this in a terminal:
 
 `mosquitto_sub -h [HESTIA_PI_IP] -d -t hestia/#`
