@@ -31,6 +31,6 @@
 <details> 
 <summary>FAQ</summary>
 
-* Configuration
-* Troubleshooting
+* [Configuration](https://github.com/HestiaPi/hestia-touch-openhab/wiki/FAQ-Configuration)
+* [Troubleshooting](https://github.com/HestiaPi/hestia-touch-openhab/wiki/FAQ-Troubleshooting)
 </details>
