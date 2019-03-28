@@ -2,7 +2,7 @@ As of 10.1 version (July 2018), you can now connect your phone to the "HESTIAPI"
 
 ***
 
-For **older versions only **see below:
+For **older versions only** see below:
 
 Insert it in your non-Windows laptop and change the file
 
