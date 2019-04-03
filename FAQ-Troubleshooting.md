@@ -11,6 +11,8 @@ Then leave your mouse alone as it does not control you cursor anymore 🙂
 
 Use only your keyboard and once you are done, press Ctrl+O to save and Ctrl+X to close.
 
+***
+
 ### Start OpenHAB2 in debug mode
 
 For OpenHAB2 (v10.x image – July 2018)
