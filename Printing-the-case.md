@@ -19,12 +19,16 @@ Bottom Thickness 1 mm
 
 **Cover specific settings**
 
-Generate Support CHECKED 
+Orientation: Print with face down
+
+Generate Support CHECKED
 
 Support Placement Touching Buildplate
 
 Support Overhang Angle 60° (to avoid supporting chamfers)
 
 **Base specific settings**
+
+Orientation: Print with wall side down
 
 Generate Support UNCHECKED
