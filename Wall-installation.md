@@ -14,4 +14,6 @@ Complete wiring according to your model instructions.
 
 Remove any protective film from the LCD if present and lock the LCD on the cover from the inside making sure the LCD's header is at the top.
 
+Guide the 4 wires through the slit of bottom partition of the cover and secure the sensor in it so that it is thermally protected from the rest of the circuit.
+
 Hold the front cover aligned to the backplate and bring closer while you make sure the pin header of the PCB is aligned to the header of the LCD. Push firmly from the sides of the cover and not from the LCD till it locks in place.
