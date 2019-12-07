@@ -9,7 +9,7 @@ SSH port: 22
 ***
 
 ### MQTT configuration
-All the topics are defined in the .things [file](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths).
+All the topics are defined in the .things [file](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths-ONE).
 
 Confirm by subscribing from another laptop to all (#) MQTT IDs and listen for published messages while you play with your HestiaPi. For Linux users, run this in a terminal:
 
