@@ -30,7 +30,7 @@
 <summary>FAQ</summary>
 
 * [Configuration](https://github.com/HestiaPi/hestia-touch-openhab/wiki/FAQ-Configuration-ONE)
-* [Troubleshooting - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/FAQ-Troubleshooting)
+* [Troubleshooting](https://github.com/HestiaPi/hestia-touch-openhab/wiki/FAQ-Troubleshooting)
 </details>
 
 ## Older models
