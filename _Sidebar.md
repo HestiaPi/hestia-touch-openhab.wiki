@@ -21,8 +21,8 @@
 * [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot-ONE)
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
-  * [Easy remote access - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
-  * [Update you DynDNS automatically - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
+  * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Easy-remote-access)
+  * [Update you DynDNS automatically](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
   * [Add atmospheric Pressure - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Add-atmospheric-Pressure)
 * [File Structure & Paths - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
 </details>
@@ -58,7 +58,7 @@
 * [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot)
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
-  * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
+  * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Easy-remote-access)
   * [Update you DynDNS automatically](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
   * [Add atmospheric Pressure](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Add-atmospheric-Pressure)
 * [File Structure & Paths](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
