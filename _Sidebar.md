@@ -18,7 +18,7 @@
 <details> 
 <summary>Configuration</summary>
 
-* [First boot - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot)
+* [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot-ONE)
 * [Connect WiFi - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
   * [Easy remote access - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
