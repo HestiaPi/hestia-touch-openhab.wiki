@@ -19,7 +19,7 @@
 <summary>Configuration</summary>
 
 * [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot-ONE)
-* [Connect WiFi - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
+* [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi)
 * Change settings
   * [Easy remote access - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
   * [Update you DynDNS automatically - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
