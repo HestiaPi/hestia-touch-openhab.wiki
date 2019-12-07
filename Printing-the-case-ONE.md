@@ -1,4 +1,4 @@
-Printing the case really depends on your own printer but here are some basic guidelines that you can adjust accordingly.
+Printing the case really depends on your own printer but here are some basic guidelines that you can adjust accordingly. The power supply for HVAC - US is too high but because we use the same design for both US and EU models, you would need to clip off one of the 3 LCD hooks. Facing the cover from the outside, cut the bottom left hook. Doesn't need to be flush.
 
 ### Files
 Download the latest (set of 2) .STL files (BaseONE*.stl and CoverONE*.stl) from our [here](https://github.com/HestiaPi/hestia-touch-case).
