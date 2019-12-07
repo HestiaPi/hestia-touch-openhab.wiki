@@ -5,7 +5,7 @@
 
 * Installation
   * [Quick installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Quick-installation-ONE)
-  * [Manual installation - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Manual-Installation-Stretch)
+  * [Manual installation - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Manual-Installation-ONE)
   * [Alternative Software - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Alternative-Software)
 </details>
 <details> 
