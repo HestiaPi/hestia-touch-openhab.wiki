@@ -23,7 +23,6 @@
 * Change settings
   * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Easy-remote-access)
   * [Update you DynDNS automatically](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
-  * [Add atmospheric Pressure - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Add-atmospheric-Pressure)
 * [File Structure & Paths - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths)
 </details>
 
