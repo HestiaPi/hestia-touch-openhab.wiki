@@ -10,7 +10,7 @@
 <details> 
 <summary>Hardware</summary>
 
-* [PCB Soldering - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-Soldering-Guide)
+* [PCB Soldering](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-ONE-Soldering-Guide)
 * [Printing the case - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Printing-the-case)
 * [Wall installation - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Wall-installation)
 * [Older models - DRAFT](https://hestiapi.com/guides/hestiapi-guide/)
