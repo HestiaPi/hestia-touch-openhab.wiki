@@ -61,12 +61,6 @@ Returns WiFi IP.
     getwlan0mac.sh 
 Returns WiFi MAC address.
 
-    HVACEnable.sh 
-Switch from the EU mode to HVAC mode and reboot. Note this also changes Celsius to Fahrenheit.
-
-    HVACDisable.sh 
-Switch from the HVAC mode to EU mode and reboot. Note this also changes Fahrenheit to Celsius.
-
     netcheck.sh 
 Cron script that checks WiFi connectivity by pinging its gateway. If no response is received at the first time, the WiFi interface is restarted and a DHCP (dynamic) IP is requested. If no response is received again RaspberryPi, the reboot command is sent. Please note this script is not enabled by default and you will need to follow the instructions supplied at the top of the file. Please also note that restarting the Pi will stop any current task and will not resume after restart.
 
@@ -75,9 +69,6 @@ Loads the Touch LCD UI.
 
     publicip.sh 
 Checks current public IP and if it matches with previous reading, it does nothing else. If current public IP is different, the latest value is sent to your dtdns.com account (manual and free account registration needed).
-
-    update.sh 
-Updates all important files from Github. Prompts user for selection of HVAC or EU mode and C or F temperature unit.
     
 <h1>Web UI</h1>
 
