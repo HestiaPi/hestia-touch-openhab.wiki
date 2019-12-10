@@ -4,8 +4,8 @@ Fix your HestiaPi's case to the wall first. If you simply want to test-drive Hes
  	<li>Insert the MicroSD card back in the Raspberry Pi. Just push it in. It does not click. It does not lock in place. A tiny part of it will stick out just enough to grab and pull it if needed.</li>
  	<li>Insert the LCD in the cover. Remove the protective film if present. Turn and push it in place. It should feel firm in place.</li>
  	<li>Take all necessary precautions before applying mains voltage so cut off the power now!</li>
- 	<li>Connect Heating, Cooling, Fan and Hot Water (depending on model) control lines on the terminal block’s contacts.</li>
- 	<li>Connect remaining wires, marked C(N) and C(L).</li>
+ 	<li>Connect all Heating, Cooling, Fan and Hot Water (depending on model) control lines on the terminal block’s contacts.</li>
+ 	<li>Connect remaining wires, marked C(N) and R(L).</li>
  	<li>Place the sensor at the bottom compartment of the cover and fit the 4 wires in the vertical slit. Note that the sensor, the little shiny square, should be placed facing outwards and ideally not be blocked by any plastic piece of the case. The red wire (Vin) goes to the top pin (Vin) on the PCB.</li>
  	<li>Align and push evenly the cover against the base aligning at the same times the pins with the LCD connector. The cover should lock when pushed all the way in. Step back and enjoy the new looks of your wall :)</li>
  	<li>If you cannot cut off the power on the cables, you are risking of HestiaPi booting before the LCD is connected. In such a scenario the LCD will not display anything but a blank white screen and you would need to restart as it is not "plug and play" like HDMI. We would advise to leave the SD card out before applying mains voltage and just before you are about to close the case, insert it but don't restart. It shouldn't boot. Once you close the case, there is a chance that it will restart. Close the case and wait 20 seconds. If nothing shows up on the screen, it didn't restart. Press reset button from the right side.</li>
