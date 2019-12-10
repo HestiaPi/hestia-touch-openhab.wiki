@@ -17,8 +17,8 @@ Fix your HestiaPi's case to the wall first. If you simply want to test-drive Hes
  	<li>While waiting, head over to the <a href="https://hestiapi.com/downloads/">downloads</a> section and download the smartphone app on your phone. Under settings set Local OpenHAB URL as http://[hestiapi_IP]:8080 and close the application</li>
  	<li>The LCD UI starts with 0 values or blank fields. This is normal until it gets ready.
  	<li>Once the LCD is showing the UI with temperature values, try and load the app again or simply use your laptop and navigate to: http://[hestiapi_IP]:8080/start/index and select “Basic UI”</li>
- 	<li>You should now be able to control the basic functions from either the App or your laptop</li>
- 	<li>Please note that the UI of app, web and LCD change with some software updates so back up your customisations before running an update.</li>
+ 	<li>You should now be able to control the basic functions from either the App or your browser</li>
+ 	<li>Please note that the UI of the app, web and LCD may change with software updates so back up your customisations before running an update.</li>
  	<li>OpenHAB2 has a great <a href="https://community.openhab.org/" target="_blank" rel="noopener">forum</a> with so much information from fellow users. Salivate at what you want to make now with it.</li>
  	<li>Feel free to explore the files under /etc/openhab2 names default.* in folders items, rules, sitemaps and things.</li>
 </ol>
