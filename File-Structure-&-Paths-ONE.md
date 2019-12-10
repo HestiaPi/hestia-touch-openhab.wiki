@@ -22,6 +22,13 @@ Logs
 
     /var/log/openhab2/events.log
     /var/log/openhab2/openhab.log
+
+<h1>LCD UI</h1>
+The LCD UI is an HTML-based page loaded on a fullscreen browser. All HTML, CSS, JS, fonts and icon files are in here
+
+    /home/pi/scripts/oneui
+
+The vue framework is used.
     
 <h1>Scripts</h1>
 In 
@@ -67,8 +74,8 @@ Cron script that checks WiFi connectivity by pinging its gateway. If no response
     openhabloader.sh 
 Loads the Touch LCD UI.
 
-    publicip.sh 
-Checks current public IP and if it matches with previous reading, it does nothing else. If current public IP is different, the latest value is sent to your dtdns.com account (manual and free account registration needed).
+    getpublicip.sh 
+Checks current public IP and if it matches with previous reading, it does nothing else. If current public IP is different, the latest value is sent to your account (manual and free account registration needed).
     
 <h1>Web UI</h1>
 
