@@ -20,4 +20,4 @@ Guide the 4 wires through the slit of bottom partition of the cover and secure t
 
 If you installed the bottom screw it may block the cover to fully insert. Clip off part of the sensor partition to allow enough clearance.
 
-Hold the front cover aligned to the backplate and bring closer while you make sure the pin header of the PCB is aligned to the header of the LCD. Push firmly from the sides of the cover and not from the LCD till it locks in place.
+Hold the front cover aligned to the backplate and bring closer while you make sure the pin header of the PCB is aligned to the header of the LCD. Push firmly from the sides of the cover and not from the LCD till it locks in place. Make sure no wires are caught in between as this may block the cover from locking in place securely.
