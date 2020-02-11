@@ -10,6 +10,7 @@
 <details> 
 <summary>Hardware</summary>
 
+* [Pinout](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-ONE-Pinout)
 * [PCB Soldering](https://github.com/HestiaPi/hestia-touch-openhab/wiki/HestiaPi-Touch-ONE-Soldering-Guide)
 * [Printing the case](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Printing-the-case-ONE)
 * [Wall installation](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Wall-installation-ONE)
