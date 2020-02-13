@@ -20,7 +20,7 @@
 <summary>Configuration</summary>
 
 * [First boot](https://github.com/HestiaPi/hestia-touch-openhab/wiki/First-boot-ONE)
-* [Boot sequence - DRAFT](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Boot-sequence-ONE)
+* [Boot sequence](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Boot-sequence-ONE)
 * [Connect WiFi](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Connect-WiFi-ONE)
 * Change settings
   * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Easy-remote-access)
