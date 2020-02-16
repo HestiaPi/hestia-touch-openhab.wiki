@@ -1,4 +1,4 @@
-## Pinout
+## Pins
 ![](https://leanpub.com/site_images/jerpi/rpiZ-08.png)
 
 ## Relays
