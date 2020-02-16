@@ -1,5 +1,5 @@
 ## Pins
-Please note the 2 different pin reference format. Pinxx and GPIOxx.
+Please note the 2 different pin reference formats. Pinxx and GPIOxx.
 ![](https://leanpub.com/site_images/jerpi/rpiZ-08.png)
 
 ## Relays
