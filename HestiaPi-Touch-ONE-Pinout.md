@@ -1,3 +1,6 @@
+## Pinout
+![](https://leanpub.com/site_images/jerpi/rpiZ-08.png)
+
 ## Relays
 ||Pin|GPIO|
 | --- | --- | --- |
