@@ -1,6 +1,10 @@
 For people who want to install everything step-by-step from their terminal we include all commands here.
+
 This is a very rough guide from our installation notes. Please read carefully as there may be some mistakes. 
+
 DO NOT SIMPLY COPY PASTE CODE without reading it first and making sure you understand what you are doing!
+
+Each installation section is marked with [SECTION_NAME] START and [SECTION_NAME] END to help you understand easier.
 
 #####  SYSTEM START  #####
 For Jessie Lite (2017-07-05-raspbian-jessie-lite.zip - http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/):
