@@ -15,7 +15,7 @@ Fix your HestiaPi's case to the wall first. If you simply want to test-drive Hes
  	<li>The full installation may take up to 20 minutes for the very first time and a few restarts are normal. Just leave it alone. You can always SSH to it. Use pi/hestia</li>
  	<li>The SD card image expands automatically to occupy the complete size of the card if available.</li>
  	<li>While waiting, head over to the <a href="https://hestiapi.com/downloads/">downloads</a> section and download the smartphone app on your phone. Under settings set Local OpenHAB URL as http://[hestiapi_IP]:8080 and close the application</li>
- 	<li>The LCD UI starts with 0 values or blank fields. This is normal until it gets ready. If it stays stuck for more than 45 minutes follow <a href="https://community.hestiapi.com/t/touchscreen-not-responding/1517/8">these</a> steps.
+ 	<li>The LCD UI starts with 0 values or blank fields. This is normal until it gets ready. If it stays stuck on 0 for more than 45 minutes follow <a href="https://community.hestiapi.com/t/touchscreen-not-responding/1517/8">these</a> steps.
  	<li>Once the LCD is showing the UI with temperature values, try and load the app again or simply use your laptop and navigate to: http://[hestiapi_IP]:8080/start/index and select “Basic UI”</li>
  	<li>You should now be able to control the basic functions from either the App or your browser</li>
  	<li>Please note that the UI of the app, web and LCD may change with software updates so back up your customisations before running an update.</li>
