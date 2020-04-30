@@ -110,7 +110,7 @@ Prerequisites:
     port 1883
     listener 9001
     protocol websockets
-    pid_file /var/run/mosquitto.pi' | sudo tee --append /etc/mosquitto/mosquitto.conf;
+    pid_file /var/run/mosquitto.pid' | sudo tee --append /etc/mosquitto/mosquitto.conf;
 
 Enter any password for user mosquitto and ENTER for the rest. User mosquitto will be removed anyway in the next steps.
 
