@@ -31,6 +31,8 @@ change pi password to hestia
 
 `sudo raspi-config` > Interfacing Options > I2C > Yes
 
+`sudo raspi-config` > Advanced Options > Expand Filesystem
+
 `sudo raspi-config` > Advanced Options > Memory Split > 16
 
 Reboot when prompted
