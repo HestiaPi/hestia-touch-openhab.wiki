@@ -14,6 +14,9 @@ With the remaining 3 larger holes mark your wall and drill according to the loca
 
 Complete wiring according to your model instructions.
 
+![Wiring Diagram for US/HVAC model](http://hestiapi.com/images/wiring-US.png)
+![Wiring Diagram for EU model](http://hestiapi.com/images/wiring-EU.png)
+
 Remove any protective film from the LCD if present and lock the LCD on the cover from the inside making sure the LCD's header is at the top.
 
 Guide the 4 wires through the slit of bottom partition of the cover and secure the sensor in it so that it is thermally protected from the rest of the circuit.
