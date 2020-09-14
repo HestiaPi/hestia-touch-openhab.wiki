@@ -163,7 +163,10 @@ Pi reboots with LCD working and stops at console prompt.
       Option        "Calibration"          "3900 218 246 3832"
     EndSection' | sudo tee /etc/X11/xorg.conf.d/99-calibration.conf;
 
-To get more precise touch, adjust the 4 numbers according to YOUR calibration output by running the calibration utility from the LCD's GUI menu.
+To get more precise touch, adjust the 4 numbers according to YOUR calibration output by running the calibration utility from the LCD's GUI menu or over pushed from the SSH to your LCD with this command:
+
+`sudo DISPLAY=:0.0 xinput_calibrator`
+
 #####   LCD END   #####
 
 #####  JAVA START  #####
