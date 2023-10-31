@@ -25,6 +25,8 @@
 * Change settings
   * [Easy remote access](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Easy-remote-access)
   * [Update you DynDNS automatically](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Update-you-DynDNS-automatically)
+  * [Remote temperature sensors](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Remote-temperature-sensors)
+  * [Ruuvi temperature sensors](https://github.com/HestiaPi/hestia-touch-openhab/wiki/Ruuvi-temperature-sensors)
 * [File Structure & Paths](https://github.com/HestiaPi/hestia-touch-openhab/wiki/File-Structure-&-Paths-ONE)
 </details>
 
